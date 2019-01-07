@@ -2,15 +2,15 @@
 
 We have the following free variables in the calculator:
 
-    * Order of primitive operations (Task selection, Resource selection, Temporal binding, Spatial binding)
-    * Task selection criteria (based on task property, i.e., ops)
-    * Resource selection criteria (based on core property, i.e., perf)
-    * Temporal Binding criteria ('longest first','random')
-    * Spatial Binding criteria ('l2f', 'random')
-    * Distribution of task operations ('uniform', 'normal')
-    * Distribution of core performance ('uniform', 'normal')
-    * Number of tasks (>0)
-    * Number of cores (>0)
+* Order of primitive operations (Task selection, Resource selection, Temporal binding, Spatial binding)
+* Task selection criteria (based on task property, i.e., ops)
+* Resource selection criteria (based on core property, i.e., perf)
+* Temporal Binding criteria ('longest first','random')
+* Spatial Binding criteria ('l2f', 'random')
+* Distribution of task operations ('uniform', 'normal')
+* Distribution of core performance ('uniform', 'normal')
+* Number of tasks (>0)
+* Number of cores (>0)
 
 For different workloads and resources, we investigate how we can 
 **minimize TTX** by configuring the free variables. 
