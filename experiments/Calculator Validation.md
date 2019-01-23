@@ -54,7 +54,7 @@ flexibility around the ordering of these operations, which we will visit later.
 Following figure is a graphical representation of the order of events with this
 primitive operations order.
 
-<img style="float:center" src="../figs/order_of_events.jpg"/>
+![ScreenShot](../figs/order_of_events.jpg)
 
 The boxes in the order A->B->C->D describe the events according to the
 previously mentioned order of primitive operations.
@@ -117,8 +117,8 @@ are tabulated below:
     <td>32</td>
     <td>0</td>
     <td>0</td>
-    <td><a href="../figs/hom_wl_hom_res_1.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_1.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_1.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_1.png">Plot</a></td>
   </tr>
 
   <tr>
@@ -140,8 +140,8 @@ are tabulated below:
     <td>32</td>
     <td>0</td>
     <td>0</td>
-    <td><a href="../figs/hom_wl_hom_res_2.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_2.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_2.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_2.png">Plot</a></td>
   </tr>
 
   <tr>
@@ -163,8 +163,8 @@ are tabulated below:
     <td>32</td>
     <td>0</td>
     <td>0</td>
-    <td><a href="../figs/hom_wl_hom_res_3.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_3.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_3.png">Plot</a></td>
   </tr>
 
   <tr>
@@ -186,8 +186,8 @@ are tabulated below:
     <td>32</td>
     <td>0</td>
     <td>0</td>
-    <td><a href="../figs/hom_wl_hom_res_4.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_4.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_4.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_4.png">Plot</a></td>
   </tr>
 
   <tr>
@@ -209,8 +209,8 @@ are tabulated below:
     <td>32</td>
     <td>0</td>
     <td>0</td>
-    <td><a href="../figs/hom_wl_hom_res_5.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_5.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_5.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_5.png">Plot</a></td>
   </tr>
 
   <tr>
@@ -232,8 +232,8 @@ are tabulated below:
     <td>32</td>
     <td>0</td>
     <td>0</td>
-    <td><a href="../figs/hom_wl_hom_res_6.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_6.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_6.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_6.png">Plot</a></td>
   </tr>
 
   <tr>
@@ -255,8 +255,8 @@ are tabulated below:
     <td>32</td>
     <td>4</td>
     <td>4</td>
-    <td><a href="../figs/hom_wl_hom_res_7.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_7.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_7.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_7.png">Plot</a></td>
   </tr>
 
   <tr>
@@ -278,8 +278,8 @@ are tabulated below:
     <td>32</td>
     <td>4</td>
     <td>4</td>
-    <td><a href="../figs/hom_wl_hom_res_8.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_8.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_8.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_8.png">Plot</a></td>
   </tr>
 
   <tr>
@@ -301,8 +301,8 @@ are tabulated below:
     <td>32</td>
     <td>4</td>
     <td>4</td>
-    <td><a href="../figs/hom_wl_hom_res_9.png">Plot</a></td>
-    <td><a href="../figs/hom_wl_hom_res_3d_9.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_9.png">Plot</a></td>
+    <td><a href="https://github.com/vivek-bala/wlms_calculator/blob/master/exps/notebook/validation/plots/hom_wl_hom_res_3d_9.png">Plot</a></td>
   </tr>
 </table>
 
