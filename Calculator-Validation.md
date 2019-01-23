@@ -16,7 +16,7 @@
             time.
   * *Assumption:* We assume that the performance of the cores do not vary
                   during execution but may vary between different workload
-                  executions.
+                  submissions.
 * **Workload:** A set of tasks where the number of operations to be performed
                 by a task is sampled from a specified distribution.
   * *Note:* The number of operations of tasks may vary spatially, i.e., number
