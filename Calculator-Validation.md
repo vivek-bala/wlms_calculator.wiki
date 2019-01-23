@@ -5,8 +5,8 @@
 * **Core:** Abstraction of a CPU that can perform a specific number of
             operations per second.
 * **Task:** Abstraction of a computational process that needs to perform a
-            specific number of operations during execution. All tasks are
-            single-core.
+            specific number of operations during execution. 
+  * *Assumption:* All tasks are single-core.
 * **Resource:** A set of cores where the number of operations per second that
                 can be performed by the task is sampled from a specified
                 distribution.
