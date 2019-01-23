@@ -1,4 +1,4 @@
-# Validation of the calculator
+# Validation of the Calculator
 
 ## Description of the various entities of the calculator
 
