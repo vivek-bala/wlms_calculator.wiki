@@ -54,7 +54,7 @@ flexibility around the ordering of these operations, which we will visit later.
 Following figure is a graphical representation of the order of events with this
 primitive operations order.
 
-![ScreenShot](../figs/order_of_events.jpg)
+![ScreenShot](https://github.com/vivek-bala/wlms_calculator/blob/master/figs/order_of_events.jpg)
 
 The boxes in the order A->B->C->D describe the events according to the
 previously mentioned order of primitive operations.
