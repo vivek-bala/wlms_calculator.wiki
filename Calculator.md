@@ -558,6 +558,243 @@ the calculator for different workloads and resource.
 TTX as a function of workload heterogeneity: [Plot](figs/uniform/ttx_het_wl.png)
 
 
+### Normal Distribution
+
+<table>
+  <tr>
+    <td> ID </td>
+    <td colspan=4>Criteria</td>
+    <td colspan=4>Workload</td>
+    <td colspan=5>Resource</td>
+    <td> Execution profile </td>
+  </tr>
+  <tr>
+    <!-- ID -->
+    <td></td>
+    <!-- Criteria -->
+    <td>TS</td>
+    <td>CS</td>
+    <td>TB</td>
+    <td>SB</td>
+    <!-- Workload -->
+    <td>Tasks</td>
+    <td>Dist</td>
+    <td>Mean</td>
+    <td>Variation</td>
+    <!-- Resource -->
+    <td>Cores</td>
+    <td>Dist</td>
+    <td>Mean</td>
+    <td>Spatial Variation</td>
+    <td>Temporal Variation</td>
+    <!-- Execution profile -->
+    <td></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>1</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Normal</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Uniform</td>
+    <td>32</td>
+    <td>0</td>
+    <td>0</td>
+    <td><a href="figs/normal/het_wl_0_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>2</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Normal</td>
+    <td>1024</td>
+    <td>2</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Uniform</td>
+    <td>32</td>
+    <td>0</td>
+    <td>0</td>
+    <td><a href="figs/normal/het_wl_2_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>3</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Normal</td>
+    <td>1024</td>
+    <td>4</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Uniform</td>
+    <td>32</td>
+    <td>0</td>
+    <td>0</td>
+    <td><a href="figs/normal/het_wl_4_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+  <td>4</td>
+  <!-- Criteria -->
+  <td>all</td>
+  <td>all</td>
+  <td>random</td>
+  <td>random</td>
+  <!-- Workload -->
+  <td>128(8)</td>
+  <td>Normal</td>
+  <td>1024</td>
+  <td>8</td>
+  <!-- Resource -->
+  <td>128</td>
+  <td>Uniform</td>
+  <td>32</td>
+  <td>0</td>
+  <td>0</td>
+  <td><a href="figs/normal/het_wl_8_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+  <td>5</td>
+  <!-- Criteria -->
+  <td>all</td>
+  <td>all</td>
+  <td>random</td>
+  <td>random</td>
+  <!-- Workload -->
+  <td>128(8)</td>
+  <td>Normal</td>
+  <td>1024</td>
+  <td>16</td>
+  <!-- Resource -->
+  <td>128</td>
+  <td>Uniform</td>
+  <td>32</td>
+  <td>0</td>
+  <td>0</td>
+  <td><a href="figs/normal/het_wl_16_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+  <td>6</td>
+  <!-- Criteria -->
+  <td>all</td>
+  <td>all</td>
+  <td>random</td>
+  <td>random</td>
+  <!-- Workload -->
+  <td>128(8)</td>
+  <td>Normal</td>
+  <td>1024</td>
+  <td>32</td>
+  <!-- Resource -->
+  <td>128</td>
+  <td>Uniform</td>
+  <td>32</td>
+  <td>0</td>
+  <td>0</td>
+  <td><a href="figs/normal/het_wl_32_val.png">Plot</a></td>
+  </tr>
+
+
+  <tr>
+  <!-- ID -->
+  <td>7</td>
+  <!-- Criteria -->
+  <td>all</td>
+  <td>all</td>
+  <td>random</td>
+  <td>random</td>
+  <!-- Workload -->
+  <td>128(8)</td>
+  <td>Normal</td>
+  <td>1024</td>
+  <td>64</td>
+  <!-- Resource -->
+  <td>128</td>
+  <td>Uniform</td>
+  <td>32</td>
+  <td>0</td>
+  <td>0</td>
+  <td><a href="figs/normal/het_wl_64_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+  <td>8</td>
+  <!-- Criteria -->
+  <td>all</td>
+  <td>all</td>
+  <td>random</td>
+  <td>random</td>
+  <!-- Workload -->
+  <td>128(8)</td>
+  <td>Normal</td>
+  <td>1024</td>
+  <td>128</td>
+  <!-- Resource -->
+  <td>128</td>
+  <td>Uniform</td>
+  <td>32</td>
+  <td>0</td>
+  <td>0</td>
+  <td><a href="figs/normal/het_wl_128_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+  <td>9</td>
+  <!-- Criteria -->
+  <td>all</td>
+  <td>all</td>
+  <td>random</td>
+  <td>random</td>
+  <!-- Workload -->
+  <td>128(8)</td>
+  <td>Normal</td>
+  <td>1024</td>
+  <td>256</td>
+  <!-- Resource -->
+  <td>128</td>
+  <td>Uniform</td>
+  <td>32</td>
+  <td>0</td>
+  <td>0</td>
+  <td><a href="figs/normal/het_wl_256_val.png">Plot</a></td>
+  </tr>
+
+</table>
+
+TTX as a function of workload heterogeneity: [Plot](figs/normal/ttx_het_wl.png)
+
+
 ## Homogeneous Workload; Dynamic, Homogeneous Resource
 
 ### Uniform Distribution
@@ -684,6 +921,131 @@ TTX as a function of workload heterogeneity: [Plot](figs/uniform/ttx_het_wl.png)
 
 TTX as a function of resource dynamism: [Plot](figs/uniform/ttx_het_res_temporal.png)
 
+
+### Normal Distribution
+
+<table>
+  <tr>
+    <td> ID </td>
+    <td colspan=4>Criteria</td>
+    <td colspan=4>Workload</td>
+    <td colspan=5>Resource</td>
+    <td> Execution profile </td>
+  </tr>
+  <tr>
+    <!-- ID -->
+    <td></td>
+    <!-- Criteria -->
+    <td>TS</td>
+    <td>CS</td>
+    <td>TB</td>
+    <td>SB</td>
+    <!-- Workload -->
+    <td>Tasks</td>
+    <td>Dist</td>
+    <td>Mean</td>
+    <td>Variation</td>
+    <!-- Resource -->
+    <td>Cores</td>
+    <td>Dist</td>
+    <td>Mean</td>
+    <td>Spatial Variation</td>
+    <td>Temporal Variation</td>
+    <!-- Execution profile -->
+    <td></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>1</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Uniform</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Normal</td>
+    <td>32</td>
+    <td>0</td>
+    <td>0</td>
+    <td><a href="figs/normal/het_res_temporal_0_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>2</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Uniform</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Normal</td>
+    <td>32</td>
+    <td>0</td>
+    <td>2</td>
+    <td><a href="figs/normal/het_res_temporal_2_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>3</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Uniform</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Normal</td>
+    <td>32</td>
+    <td>0</td>
+    <td>4</td>
+    <td><a href="figs/normal/het_res_temporal_4_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>4</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Uniform</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Normal</td>
+    <td>32</td>
+    <td>0</td>
+    <td>8</td>
+    <td><a href="figs/normal/het_res_temporal_8_val.png">Plot</a></td>
+  </tr>
+</table>
+
+TTX as a function of resource dynamism: [Plot](figs/normal/ttx_het_res_temporal.png)
+
 ## Homogeneous Workload; Static, Heterogeneous Resource
 
 ### Uniform Distribution
@@ -809,3 +1171,128 @@ TTX as a function of resource dynamism: [Plot](figs/uniform/ttx_het_res_temporal
 </table>
 
 TTX as a function of resource heterogeneity: [Plot](figs/uniform/ttx_het_res_spatial.png)
+
+
+### Uniform Distribution
+
+<table>
+  <tr>
+    <td> ID </td>
+    <td colspan=4>Criteria</td>
+    <td colspan=4>Workload</td>
+    <td colspan=5>Resource</td>
+    <td> Execution profile </td>
+  </tr>
+  <tr>
+    <!-- ID -->
+    <td></td>
+    <!-- Criteria -->
+    <td>TS</td>
+    <td>CS</td>
+    <td>TB</td>
+    <td>SB</td>
+    <!-- Workload -->
+    <td>Tasks</td>
+    <td>Dist</td>
+    <td>Mean</td>
+    <td>Variation</td>
+    <!-- Resource -->
+    <td>Cores</td>
+    <td>Dist</td>
+    <td>Mean</td>
+    <td>Spatial Variation</td>
+    <td>Temporal Variation</td>
+    <!-- Execution profile -->
+    <td></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>1</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Uniform</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Normal</td>
+    <td>32</td>
+    <td>0</td>
+    <td>0</td>
+    <td><a href="figs/normal/het_res_temporal_0_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>2</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Uniform</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Normal</td>
+    <td>32</td>
+    <td>2</td>
+    <td>0</td>
+    <td><a href="figs/normal/het_res_spatial_2_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>3</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Uniform</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Normal</td>
+    <td>32</td>
+    <td>4</td>
+    <td>0</td>
+    <td><a href="figs/normal/het_res_spatial_4_val.png">Plot</a></td>
+  </tr>
+
+  <tr>
+  <!-- ID -->
+    <td>4</td>
+    <!-- Criteria -->
+    <td>all</td>
+    <td>all</td>
+    <td>random</td>
+    <td>random</td>
+    <!-- Workload -->
+    <td>128(8)</td>
+    <td>Uniform</td>
+    <td>1024</td>
+    <td>0</td>
+    <!-- Resource -->
+    <td>128</td>
+    <td>Normal</td>
+    <td>32</td>
+    <td>8</td>
+    <td>0</td>
+    <td><a href="figs/normal/het_res_spatial_8_val.png">Plot</a></td>
+  </tr>
+</table>
+
+TTX as a function of resource heterogeneity: [Plot](figs/normal/ttx_het_res_spatial.png)
