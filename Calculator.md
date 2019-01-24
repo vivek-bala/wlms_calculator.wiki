@@ -1173,7 +1173,7 @@ TTX as a function of resource dynamism: [Plot](figs/normal/ttx_het_res_temporal.
 TTX as a function of resource heterogeneity: [Plot](figs/uniform/ttx_het_res_spatial.png)
 
 
-### Uniform Distribution
+### Normal Distribution
 
 <table>
   <tr>
