@@ -350,8 +350,6 @@ the calculator for different workloads and resource.
     <td>Mean</td>
     <td>Spatial Variation</td>
     <td>Temporal Variation</td>
-    <!-- Validation plot -->
-    <td></td>
     <!-- Execution profile -->
     <td></td>
   </tr>
@@ -591,8 +589,6 @@ TTX as a function of workload heterogeneity: [Plot](figs/uniform/ttx_het_wl.png)
     <td>Mean</td>
     <td>Spatial Variation</td>
     <td>Temporal Variation</td>
-    <!-- Validation plot -->
-    <td></td>
     <!-- Execution profile -->
     <td></td>
   </tr>
@@ -719,8 +715,6 @@ TTX as a function of resource dynamism: [Plot](figs/uniform/ttx_het_res_temporal
     <td>Mean</td>
     <td>Spatial Variation</td>
     <td>Temporal Variation</td>
-    <!-- Validation plot -->
-    <td></td>
     <!-- Execution profile -->
     <td></td>
   </tr>
